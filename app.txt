@@ -1,2 +1,3 @@
 Git Collaboration Demo
 API endpoint created
+Authentication added
